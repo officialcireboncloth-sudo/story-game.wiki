@@ -28,4 +28,14 @@
 5. Kursi
 6. Buku
 7. Pulpen
-8. 
+8. Lemari
+9. Loker
+10. Lembaran Kertas
+11. Komputer
+
+
+
+**Petunjuk/Bukti***
+
+1. Diary Delia
+2. Kartu Peminjaman Buku Perpustakaan
