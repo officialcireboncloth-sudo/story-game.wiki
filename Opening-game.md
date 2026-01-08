@@ -1,4 +1,4 @@
-PEMBACA BERITA:
+# PEMBACA BERITA:
 
 Selamat Siang pemirsa.
 
@@ -29,3 +29,114 @@ atau ada sesuatu yang sengaja disembunyikan?
 Kami akan terus mengikuti perkembangan kasus ini dan menyajikannya untuk Anda.
 
 Saya astuti, terima kasih telah menyaksikan. Selamat malam.
+
+
+Handphone Dion tiba-tiba berbunyi.
+Layar menyala.
+
+Sebuah pesan masuk.
+
+Dion melihat nama pengirimnya.
+
+Delia.
+
+Adiknya sendiri.
+
+## ISI PESAN (VOICE OVER / TEKS LAYAR):
+
+### Assalamualaikum, Kak.
+
+### Sebelumnya aku mau berterima kasih banyak sama kakak.
+### Terima kasih karena selama ini kakak sudah baik dan selalu jagain aku.
+
+### Maaf ya, Kak… aku belum bisa jadi adik yang baik.
+### Belum bisa jadi anak yang membanggakan keluarga.
+
+### Di sini aku sudah tidak kuat lagi, Kak.
+### Aku merasa hidup aku sudah tidak berguna.
+
+### Aku ingin menyusul Ibu dan Bapak, Kak.
+
+### Semoga di sana Ibu dan Bapak bisa memaafkan aku,
+### karena aku menyusul mereka terlalu cepat.
+
+### Terima kasih atas semua yang sudah kakak berikan ke aku.
+
+### Aku sayang sama Kakak.
+
+### Delia
+### 30 Desember 2012
+
+
+HENING.
+
+Tangan Dion gemetar.
+
+## SCENE – GAMEPLAY PROMPT
+
+### Action 🔘 [ HUBUNGI ]
+
+Dion menekan tombol telepon.
+
+Nada dering terdengar.
+Tut… tut… tut…
+
+Tidak diangkat.
+Ia mencoba lagi.
+Dan lagi.
+Tetap tidak ada jawaban.
+
+Nada dering itu terasa panjang dan menyesakkan.
+
+### TIBA-TIBA…
+
+Handphone Dion berbunyi kembali.
+
+Nomor tidak dikenal.
+
+Dion mengangkat dengan panik.
+
+### DION:
+### Halo, Dek… kamu di mana, Dek?
+
+### SUARA PRIA (GUGUP):
+### Halo… halo… Mas Dion… hmm… ini… anu, Mas Dion…
+
+### DION:
+### Iya, Pak… kenapa? Bisa lebih jelas ngomongnya?
+
+### PAIJO – SECURITY SEKOLAH:
+### Mas Dion… ini Paijo… satpam sekolah…
+### Saya mau ngabarin…
+### hmm… tadi… tadi Delia…
+
+### (suara terhenti, berat)
+
+### PAIJO (LANJUT):
+### Delia, Mas…
+### adik Mas Dion…
+### ditemukan gantung diri
+### di WC kelas sebelas.
+
+### DION:
+### Hah…?
+
+SUARA HILANG.
+
+LAYAR GELAP.
+
+Suara dunia seakan menghilang.
+
+## SCENE TERAKHIR
+
+Sebuah nisan kuburan.
+
+Tulisan perlahan terlihat jelas.
+
+### DELIA BINTI ROHMAN
+### WAFAT
+### 31 DESEMBER 2012
+
+Angin berhembus pelan.
+
+Daun-daun kering jatuh satu per satu.
