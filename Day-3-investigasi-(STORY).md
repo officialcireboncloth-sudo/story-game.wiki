@@ -4,7 +4,7 @@
 
 - Pak Aji — Kepala Sekolah
 - Pak Jono — Guru Seni Budaya
-- Pak Sudirman — Guru Agama
+- Pak Sudirman — Guru Scient
 - Pak Jaya — Guru Olahraga
 
 ## OBJEKTIF UTAMA
