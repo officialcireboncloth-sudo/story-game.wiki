@@ -12,9 +12,6 @@ terlalu normal.
 
 ### 🔔 Bel pulang berbunyi.
 
-Siswa-siswa keluar.
-Dion tidak ikut arus.
-
 ### 🎵 Musik investigasi pelan masuk
 
 🔔 OBJEKTIF BARU
@@ -40,7 +37,7 @@ Buat keributan besar agar perhatian teralihkan.
 📍 Lokasi:
 Area kantin belakang sekolah.
 
-📌 Item Cerita yang DIBUTUHKAN (sudah dikenal sebelumnya):
+📌 Item Cerita yang DIBUTUHKAN :
 
 ### Bahan bakar (item cerita)
 
@@ -141,12 +138,12 @@ kapan semuanya terjadi
 
 ### KENYATAAN (BELUM DIUNGKAP KE PLAYER)
 
-Pak Jaya mengumpulkan bukti diam-diam
-Foto-foto itu bukan miliknya
-Ia mencoba membongkar kebenaran
-Kepala sekolah terus menghalangi
-Namun untuk saat ini—
-player dibiarkan yakin bahwa Pak Jaya adalah pelaku.
+- Pak Jaya mengumpulkan bukti diam-diam
+- Foto-foto itu bukan miliknya
+- Ia mencoba membongkar kebenaran
+- Kepala sekolah terus menghalangi
+- Namun untuk saat ini—
+- player dibiarkan yakin bahwa Pak Jaya adalah pelaku.
 
 PENUTUP DAY 5
 
@@ -157,4 +154,4 @@ Hanya tersisa:
 rasa marah
 rasa yakin
 
-dan satu kesimpulan yang terlalu mudah
+dan satu kesimpulan yang terlalu mudah.
