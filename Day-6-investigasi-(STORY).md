@@ -47,15 +47,14 @@ Pintu itu terkunci PIN.
 
 ### 🔔 CATATAN NARATIF:
 
-- PIN pintu ini hanya diketahui oleh Kepala Sekolah dan guru yang bertanggung jawab atas laboratorium.
-- PUZZLE – PIN BASEMENT (IMPLISIT)
-- Pemain tidak diberi angka langsung.
+PIN pintu ini hanya diketahui oleh Kepala Sekolah dan guru yang bertanggung jawab atas laboratorium.
+
+## PUZZLE – PIN BASEMENT (IMPLISIT)
+
 - Petunjuk tersebar dan harus diingat:
-- Tulisan Delia di WC → urutan kata/angka samar
-- Laptop Pak Jaya → potongan kode tak utuh
-- Meja Kepala Sekolah → catatan kecil terlipat
-- Perpustakaan → nomor rak & tanggal berulang
-- Meja kelas Delia → coretan kecil di sudut meja
+- Tulisan Delia di WC  
+- Perpustakaan 
+- Meja kelas Delia 
 
 Jika pemain menghubungkan semuanya,
 PIN akan terbuka tanpa tutorial.
