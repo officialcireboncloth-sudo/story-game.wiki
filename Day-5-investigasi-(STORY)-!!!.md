@@ -499,6 +499,7 @@ kapan semuanya terjadi
 - player dibiarkan yakin bahwa Pak Jaya adalah pelaku.
 
 PENUTUP DAY 5
+ jam menunjukan jam 23;50 dion harus segera pulang 
 
 🔔 DAY 5 SELESAI
 
