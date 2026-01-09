@@ -84,7 +84,104 @@ foto apa ini… kok banyak sekali…”
 - Foto seorang siswi dipeluk pria dewasa (diambil dari jauh)
 -Foto kuburan di belakang sekolah
 
-### 🎵 Musik berubah berat
+### 🎵 Musik berubah berat 
+
+POV – Setelah Kebakaran Dipadamkan
+
+Asap masih menggantung di udara. Bau kabel terbakar dan plastik meleleh menyelimuti lorong sekolah yang gelap. Lampu darurat berkedip tidak stabil, memantulkan bayangan panjang di dinding.
+Dion berdiri di ruang Guru.
+
+Laptop di atas meja masih menyala.
+Tangannya gemetar saat membuka folder tersembunyi. File rekaman, log eksperimen, dan satu folder bernama “SUBJECT_B”.
+
+Klik.
+
+## INTERRUPT EVENT
+
+Suara sepatu bot mendekat.
+Security (teriak):
+### “HEY! NGAPAIN KAMU DI SITU?!”
+
+Dion menoleh.
+Pintu terbuka paksa.
+
+Security:
+
+### “MALING!!!”
+
+## CHASE SEQUENCE – DIMULAI
+
+- Sirene keamanan berbunyi pendek. Lampu lorong berubah merah.
+- Dion membanting laptop, berlari keluar laboratorium.
+
+## Gameplay Aktif
+
+- Kamera over-the-shoulder
+- Nafas Dion terdengar berat
+- Detak jantung meningkat (audio cue)
+- Security mengejar sambil membawa senter dan HT
+
+## MEKANIK STEALTH – HIDE & SURVIVE
+
+Dion tidak bisa melawan.
+Satu-satunya pilihan: bersembunyi dan memutus line of sight.
+
+- Spot Persembunyian (Interaktif)
+- Loker Sekolah
+- Dion masuk cepat, pintu ditutup perlahan
+- Mini-game: Bersembunyi sampai satpam menjauh
+Jika gagal → security membuka loker
+
+- Tempat Sampah Besar
+- Kamera sangat sempit
+
+## Ada suara lalat & cairan menetes
+
+Risiko: jika bergerak → bunyi plastik
+
+Kelas Kosong
+Dion bisa:
+
+## Bersembunyi di bawah meja
+- Di balik tirai
+
+## Security menyenter masuk kelas
+
+Ruang Gelap / Gudang
+
+Cahaya hampir nol
+
+Musuh kehilangan visual tapi mendengar suara
+
+Player harus jalan pelan (no sprint)
+
+AI SECURITY BEHAVIOR
+
+Jika kehilangan Dion:
+Berhenti
+
+“Target hilang… cek lantai dua.”
+Setelah ±30 detik → patrol ulang
+
+## TRANSISI LANJUTAN
+
+Begitu security pergi…
+Dion keluar perlahan dari persembunyian.
+Ia melihat:
+Peta evakuasi sekolah di dinding
+Tanda arah menuju Basement
+Monolog Dion (pelan):
+
+### “Laptop itu… gak boleh sampai mereka tau aku lihat isinya.”
+
+Camera tilt ke pintu basement.
+
+Objective baru muncul:
+“Cari jalan aman menuju basement”
+
+Gagal bersembunyi = caught → restart checkpoint
+
+
 
 🔔 CLUE BARU
 
