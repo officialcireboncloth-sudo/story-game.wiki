@@ -182,6 +182,262 @@ Objective baru muncul:
 Gagal bersembunyi = caught → restart checkpoint
 
 
+## SCENE LANJUTAN – LORONG KELAS (MENUJU BASEMENT)
+
+Lorong kelas lengang.
+Lampu neon menyala setengah, berdengung pelan.
+Dion berjalan perlahan sambil memperhatikan denah sekolah yang sudah lusuh di dinding.
+
+Monolog Dion (dalam hati):
+“Basement… harusnya ada di Laboratorium lama sekolah.”
+Saat Dion melangkah lebih jauh—
+
+EVENT TAK TERDUGA
+
+Di ujung lorong…
+Pak Sudirman muncul.
+
+Langkahnya sempoyongan.
+Kepalanya tertunduk.
+Napasnya berat, tidak beraturan.
+
+Dion refleks berhenti dan bersembunyi di balik pilar kelas.
+
+OBSERVATION MODE (PLAYER DIAM)
+
+Pak Sudirman tampak tidak normal.
+Bajunya basah oleh darah, merembes dari dada dan perut
+Bahunya tampak melebar
+Lengannya membesar, otot menegang tidak wajar
+
+Jari-jemari memanjang, kuku berubah menjadi cakar
+Ia mengeram, menahan sesuatu di dalam tubuhnya.
+“Hrrr… sssrrr…”
+
+Suara itu seperti manusia yang menahan sakit…
+atau sesuatu yang ingin keluar.
+
+## FOLLOW SEQUENCE – STEALTH WAJIB
+
+Pak Sudirman bergegas menuju Laboratorium lama.
+Objective Update:
+Ikuti Pak Sudirman tanpa ketahuan
+Player tidak boleh terlalu dekat
+Jika menginjak pecahan kaca → Pak Sudirman menoleh
+Kamera menyorot bayangan tubuhnya yang makin aneh
+
+## PINTU AKSES – PIN TERKUNCI
+
+Pak Sudirman berhenti di depan pintu laboratorium.
+Pintu besi.
+Di sampingnya: Keypad PIN.
+
+Ia memasukkan kode dengan tangan yang masih bergetar.
+Pintu terbuka.
+Pak Sudirman masuk dan pintu menutup otomatis.
+Dion mendekat.
+
+## HUD muncul:
+
+### PIN Required
+
+Dion belum bisa masuk.
+
+## INSIDE EVENT – AUDIO HOROR
+
+Dari balik pintu…
+Suara benda jatuh
+Bunyi toples kaca dibuka
+Terdengar suara perempuan teredam
+
+Menangis?
+Atau merintih?
+Dion menoleh ke samping.
+
+## MIRROR EVENT
+
+ada jendela di laboratorium.
+Dion mengintip.
+
+## CUTSCENE – TERUNGKAP
+Di dalam ruangan—
+Pak Sudirman membuka toples kaca besar.
+Isinya tidak jelas bentuknya.
+Basah. Menggumpal. Menjijikkan.
+Ia memakan isi toples itu dengan rakus.
+Suara kunyahan basah memenuhi ruangan.
+Perlahan…
+
+Tubuhnya mengecil kembali
+
+Cakar menghilang
+Nafasnya stabil
+Wajahnya kembali normal seperti manusia
+Dion menutup mulutnya sendiri.
+Monolog Dion (gemetar):
+
+“Apa… apa yang barusan dia makan…?”
+
+## TRIGGER DARURAT – TELEPON
+
+Bunyi dering HP.
+Pak Sudirman mengangkat telepon.
+Wajahnya kembali dingin.
+Tenang. Seperti tidak terjadi apa-apa.
+
+## STEALTH CRITICAL MOMENT
+
+Objective Update (MERAH):
+SEMBUNYI SEKARANG
+Jika Dion terlambat:
+Pak Sudirman keluar
+
+### Instant kill
+
+Spot Persembunyian Aktif
+Lemari alat
+Meja rusak
+Ruang gelap samping lab
+KELUAR RUANGAN
+
+Pak Sudirman membuka pintu.
+Ia berhenti sejenak.
+Sniffing animation.
+
+“Hm… bau orang asing…”
+
+Ia waspada. Menyapu lorong dengan pandangan tajam.
+Dion harus diam total.
+
+## DROP EVENT – PETUNJUK PENTING
+
+Pak Sudirman berjalan cepat sambil:
+Membawa beberapa dokumen
+Masih berbicara di telepon
+Karena tergesa-gesa…
+
+## 📄 SATU DOKUMEN TERJATUH KE LANTAI
+
+Pak Sudirman tidak menyadarinya dan pergi menjauh.
+Lorong kembali sunyi.
+
+## AFTERMATH
+
+Dion keluar dari persembunyian.
+Ia menatap dokumen di lantai.
+Objective Baru:
+Ambil dokumen yang terjatuh
+Camera close-up ke kertas itu.
+Fade to black.
+
+## CATATAN PENTING UNTUK GAMEPLAY
+
+Pak Sudirman sekarang ancaman utama
+Instant kill jika tertangkap
+Dokumen = kunci ke basement + lore utama
+Monster form hanya muncul di area tertentu
+
+
+SCENE – DOKUMEN YANG TERJATUH
+INT. LORONG LABORATORIUM – MALAM
+
+Langkah Pak Sudirman menghilang di ujung lorong.
+Sunyi.
+
+Hanya bunyi listrik berdengung dan tetesan air dari plafon.
+Dion keluar perlahan dari persembunyiannya. Pandangannya langsung tertuju ke selembar kertas di lantai, tepat di depan pintu laboratorium.
+Ia berjongkok dan mengambilnya.
+Tangannya sedikit bergetar.
+
+## INSPECTION MODE – DOKUMEN
+
+Kertas itu bukan dokumen resmi, melainkan catatan tangan di kertas A4 biasa, sudah terlipat beberapa kali.
+Sebagian besar isinya diblok tebal dengan spidol hitam, seperti sengaja disamarkan.
+Namun, beberapa bagian masih terbaca.
+
+## TEKS YANG TERLIHAT:
+
+SUBJEK
+### KONDISI TIDAK STABIL
+
+AKSES BASEMENT
+
+TELAH DIAMANKAN
+LOKASI
+DI BELAKANG SEKOLAH
+
+JANGAN DIPINDAHKAN
+TUNGGU INSTRUKSI
+
+Beberapa tinta spidol tampak tidak rata, seperti ditulis tergesa-gesa.
+
+
+DETAIL REALISTIS TAMBAHAN
+
+Di sudut kertas ada noda cairan gelap (tidak jelas darah atau zat lain)
+Kertas berbau kimia tajam, mirip laboratorium
+Ada bekas lipatan lama → sering dibawa di saku jas
+Ini memperkuat bahwa catatan itu penting dan pribadi, bukan sekadar memo.
+
+## LOGIKA DEDUKSI DION
+
+Dion menatap kertas itu lama.
+Monolog internal (tenang tapi tegang):
+
+“Kalau yang di basement sudah ‘diamankan’…
+berarti yang sekarang dia lindungi bukan di sana.”
+
+“Dan kalau sampai harus disembunyikan di belakang sekolah…”
+
+Dion mengangkat kepala.
+Ia mengingat:
+
+Area belakang sekolah jarang dipakai
+Ada bangunan tua, gudang, dan pagar rusak
+Dekat jalur pembuangan air
+
+OBJECTIVE UPDATE (MASUK AKAL)
+
+UI muncul pelan:
+
+OBJECTIVE BARU:
+Selidiki area belakang sekolah
+
+Catatan kecil di UI:
+
+“Area ini kemungkinan menyimpan bukti atau objek berbahaya.”
+TRANSISI LOKASI – NATURAL
+Dion melipat kembali kertas itu dan memasukkannya ke saku.
+Ia tidak berlari.
+Ia memilih jalan memutar melalui lorong kelas menuju pintu darurat.
+
+Audio ambience berubah:
+
+Angin malam
+Ranting pohon bergesek
+Jauh terdengar suara anjing
+HOOK NARATIF (REALISTIS & KUAT)
+Sebelum Dion membuka pintu belakang sekolah, kamera berhenti sejenak.
+Close-up ke kertas di saku Dion.
+
+Tulisan “TELAH DIAMANKAN” terlihat lagi.
+
+Lalu fade ke hitam.
+KENAPA INI LEBIH REALISTIS
+
+Alasan kuat bergerak lokasi
+Dion tidak langsung tahu semuanya, tapi cukup yakin untuk menyelidiki.
+
+Tidak terlalu informatif
+Horor efektif justru dari informasi yang dipotong.
+
+Masuk akal secara manusia
+Orang yang panik sering menutup catatan penting secara tidak rapi.
+
+Menjaga misteri
+“Apa yang diamankan?” belum terjawab.
+
+
 
 🔔 CLUE BARU
 
