@@ -1,5 +1,5 @@
 ## POV: Dion
-
+DION LUPA MEMBAWA HANDPHONE
 
 Dion terbangun dari tidurnya.
 Wajahnya tegang, seperti belum benar-benar beristirahat.
