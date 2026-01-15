@@ -1,4 +1,5 @@
 0.**WORLD**
+
 -Player diberi waktu 6 hari untuk mengumpulkan bukti dan mendapat ending sesuai bukti yang terkumpul.
 
 -Setting waktu permainan terdapat siang dan malam.
@@ -11,6 +12,12 @@
 
 -Permainan saat malam Player harus mencari bukti yang tersebar di setiap ruangan sekolah sambil menghindari pengawasan dari satpam sekolah yang sedang berjaga malam, dan di hari ke-4 Pelaku akan mencari Player untuk membunuhnya.
 -Dilorong dan setiap ruangan terdapat tempat untuk bersembunyi (Lemari, dibawah meja guru)
+
+- Untuk berganti hari player harus pulang ke kamarnya dan tidur
+
+- Progress mengumpulkan barang bukti terupdate di papan tulis milik Dion di kamarnya
+
+- ada sebuah telepon di kamar dion untuk melapor polisi sebagai bentuk cara mendapat ending
 
 1. **PLAYER**
 
