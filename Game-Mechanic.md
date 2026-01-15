@@ -29,6 +29,10 @@
 
 -Player dapat menunduk, melompat, berlari, dan mengendap
 
+- Terdapat sanity meter atau rasa takut player jika terlalu lama di dalam ruangan akan terus menurun, jika sanity meter mencapai batas gangguan dari setan atau arwah korban mulai berdatangan
+
+- Terdapat item "Buku Suci" yang dapat menambah Sanity Player namun membuat curiga dan mengundang Security datang ke arahnya
+
 2. **ENEMY**
 
 A. Kepala Sekolah
